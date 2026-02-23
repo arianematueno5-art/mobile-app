@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+/* HEADER */
+header{
+    padding:20px 0;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color: #b10b99;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:20px;
+    color:rgb(211, 18, 211);
+}
+
+/* HERO */
+.hero{
+    background: linear-gradient(to right, white 50%,);
+    padding:100px;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text h1{
+    font-size:40px;
+}
+
+.hero-text h2{
+    color:#ff2fa0;
+    font-size:35px;
+    margin:10px 0;
+}
+
+.hero-text p{
+    margin:20px 0;
+    max-width:400px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(to right,#ff4dc4,#a64dff);
+    color:white;
+    cursor:pointer;
+}
+
+/* HERO IMAGE */
+.hero-image img{
+    width:500px;
+    position: relative;
+    margin-top: -50px;
+    left: 480px;
+}
+.hero-image{
+    position: relative;
+}
+
+/* FEATURES */
+.features{
+    padding:80px 0;
+    text-align:center;
+}
+
+.section-title{
+    margin-bottom:50px;
+    color:#ff2fa0;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:300px;
+    padding:30px;
+    background:#fff;
+  
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.card img{
+    width:100px;
+    margin:auto;
+}
+
+/* ABOUT */
+.about{
+    border: 2px solid;
+    padding:80px 10%;
+}
+
+.about-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.about-image img{
+    width:300px;
+    height: 300px;
+    position: absolute;  
+    margin-left: 25%;
+}
+.about-image {
+    position: relative;
+}
+
+.about-text h2{
+    color: rgb(229, 105, 229);
+    padding: 10%;
+    align-items: center;
+}
+
+.about-text h3{
+    color: rgb(32, 30, 30);
+    padding: 2%;
+}
+
+.buttons{;
+    padding:2%;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(to right,#ff4dc4,#a64dff);
+    color:white;
+    cursor:pointer;
+}
